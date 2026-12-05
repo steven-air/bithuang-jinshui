@@ -1,9 +1,9 @@
 {
-  "syncedAt": "2026-12-04T03:07:04.344Z",
+  "syncedAt": "2026-12-05T10:38:04.826Z",
   "closeSource": "https://www.btbjb.com/data/btc_daily.csv",
   "ohlcSource": "https://query1.finance.yahoo.com/v8/finance/chart/BTC-USD",
-  "previousLatestDate": "2026-12-04",
-  "latestCloseDate": "2026-12-04",
-  "latestOhlcDate": "2026-12-04",
+  "previousLatestDate": "2026-12-05",
+  "latestCloseDate": "2026-12-05",
+  "latestOhlcDate": "2026-12-05",
   "addedCloseRows": 0
 }
